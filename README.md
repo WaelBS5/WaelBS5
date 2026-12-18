@@ -1,9 +1,12 @@
+<h1 align="center">Hi 👋, I'm Wael</h1>
 
-# Hey, I'm Wael 👋
+<p align="center">
+  Software Engineering student interested in Enterprise Intelligence & Applied AI.
+</p>
 
-Software Engineering student interested in Enterprise Intelligence & Applied AI.
-
-![Profile views](https://komarev.com/ghpvc/?username=waelbs5&label=Profile%20views&color=0e75b6&style=flat)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=waelbs5&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
 - 🧠 Building at the intersection of AI, software engineering, and enterprise intelligence.
 - 🔬 Curious about ontologies, knowledge graphs, and agentic systems.
